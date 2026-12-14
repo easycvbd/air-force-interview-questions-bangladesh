@@ -1,52 +1,40 @@
-# ✈️ Air Force Interview Questions Bangladesh | বিমান বাহিনী ইন্টারভিউ প্রশ্ন
+# Air Force Interview Questions Bangladesh — বিমান বাহিনী ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+বাংলাদেশ বিমান বাহিনীর ভাইভায় **মুক্তিযুদ্ধ, বিমান বাহিনীর ইতিহাস, বিমান ও বিমানঘাঁটি** আর শৃঙ্খলার প্রতি মনোভাব থেকে প্রশ্ন আসে। এই পেজে **Bangladesh Air Force interview questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Air Force Interview Questions Bangladesh** by **Easy CV BD** helps Bangladesh Air Force candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ air force প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/air-force-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**বিমান বাহিনী ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড বাংলাদেশ বিমান বাহিনীর প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to join the Bangladesh Air Force?
+3. What is the main duty of the Air Force?
+4. What do you know about aircraft and air bases?
+5. Are you ready for strict discipline and training?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| ✈️ Live Air Force Interview Questions | https://easycvbd.com/interview-question-generator/air-force-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **মুক্তিযুদ্ধ ও বিমান বাহিনীর ইতিহাস** — প্রতিষ্ঠা, গুরুত্বপূর্ণ ঘটনা ও ভূমিকা
+- **বিমান ও বিমানঘাঁটি** — প্রধান ঘাঁটি ও বিমানের ধরন সম্পর্কে মৌলিক জ্ঞান
+- **নিজের জেলা** — জেলার ইতিহাস, বিখ্যাত স্থান ও মুক্তিযুদ্ধের ঘটনা
+- **সাম্প্রতিক বিষয়** — দেশের ও প্রতিরক্ষা খাতের হালনাগাদ খবর
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to join the Bangladesh Air Force? | কেন বাংলাদেশ বিমান বাহিনীতে যোগ দিতে চান? |
-| 3 | What is the main duty of the Air Force? | বিমান বাহিনীর প্রধান দায়িত্ব কী? |
-| 4 | What do you know about aircraft and air bases? | বিমান ও বিমানঘাঁটি সম্পর্কে কী জানেন? |
-| 5 | Are you ready for strict discipline and training? | কঠোর শৃঙ্খলা ও প্রশিক্ষণের জন্য প্রস্তুত কি? |
+- পরিপাটি চুল ও আনুষ্ঠানিক পোশাকে যান, সব মূল সার্টিফিকেট সঙ্গে নিন
+- শৃঙ্খলা ও প্রশিক্ষণের কঠোরতা সম্পর্কে বাস্তবসম্মত উত্তর দিন
+- সংক্ষেপে, স্পষ্টভাবে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise liberation war, air force history, and current affairs. | মুক্তিযুদ্ধ, বিমান বাহিনীর ইতিহাস ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Keep a neat haircut and formal dress. | পরিপাটি চুল ও আনুষ্ঠানিক পোশাক রাখুন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ air force category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-air force interview questions bangladesh, bangladesh air force viva, air force job interview bd, বিমান বাহিনী ইন্টারভিউ প্রশ্ন, বিমান বাহিনী ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — air force interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
